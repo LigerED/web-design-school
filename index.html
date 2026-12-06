@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Школа веб-дизайна в Таганроге — курсы графического дизайна и вёрстки</title>
+
+  <meta
+    name="description"
+    content="Обучение веб-дизайну, графическому дизайну (Photoshop, Illustrator) и вёрстке сайтов (HTML, CSS, JS, Bootstrap) в Таганроге. Акции на курсы, преподаватели и запись онлайн."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ligered.github.io/web-design-school/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Школа веб-дизайна — Таганрог" />
+  <meta
+    property="og:description"
+    content="Курсы по Photoshop, Illustrator, HTML, CSS, JS и Bootstrap в Таганроге. Записывайтесь на обучение онлайн."
+  />
+  <meta property="og:image" content="https://ligered.github.io/web-design-school/img/hero.jpg" />
+
+  <!-- Микроразметка Schema.org -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Школа веб-дизайна — Таганрог",
+      "description": "Курсы графического дизайна и веб-вёрстки в Таганроге.",
+      "telephone": "+7-800-800-5088",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Таганрог",
+        "addressCountry": "RU"
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div id="top"></div>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+        <a href="#top" class="brand scroll-top-logo" aria-label="WEB-ДИЗАЙН — на вверх">
+            <!-- Замени на свой SVG логотипа из Figma -->
+            <span class="brand-hex" aria-hidden="true"></span>
+            <span class="brand-text">WEB-<br />ДИЗАЙН</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Основная навигация">
+            <a href="#about">О НАС</a>
+            <a href="#promos">АКЦИИ</a>
+            <a href="#courses">КАТАЛОГ КУРСОВ</a>
+            <a href="#teachers">ПРЕПОДАВАТЕЛИ</a>
+            <a href="#enroll">ЗАПИСАТЬСЯ НА КУРС</a>
+        </nav>
+
+        <button
+            type="button"
+            class="burger-btn"
+            id="burgerOpen"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        </div>
+
+        <div class="container subheader-bar">
+        <div class="subheader-info">
+            <a href="tel:88008005088" class="phone-link">8-800-800-5088</a>
+            <h1 class="school-title">ШКОЛА ВЕБ-ДИЗАЙНА.<br />ТАГАНРОГ</h1>
+        </div>
+
+        <div class="subheader-actions">
+            <a href="#enroll" class="btn-pill">Пройти курс</a>
+            <div class="lang-switch desktop-lang" role="group" aria-label="Выбор языка">
+            <button type="button" class="lang-btn" data-lang="eng">ENG</button>
+            <span class="lang-divider">|</span>
+            <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+            </div>
+        </div>
+        </div>
+    </header>
+
+  <!-- Мобильное меню (по макету iPhone 8 Plus - 2) -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-top">
+      <a href="#top" class="brand mobile-brand">
+        <span class="brand-hex" aria-hidden="true"></span>
+        <span class="brand-text">WEB-<br />ДИЗАЙН</span>
+      </a>
+      <button
+        type="button"
+        class="close-btn"
+        id="burgerClose"
+        aria-label="Закрыть меню"
+      >
+        &times;
+      </button>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="#about" class="mobile-nav-link">О НАС</a>
+      <a href="#promos" class="mobile-nav-link">АКЦИИ</a>
+      <a href="#courses" class="mobile-nav-link">КАТАЛОГ КУРСОВ</a>
+      <a href="#teachers" class="mobile-nav-link">ПРЕПОДАВАТЕЛИ</a>
+      <a href="#enroll" class="mobile-nav-link">ЗАПИСАТЬСЯ НА КУРС</a>
+    </nav>
+
+    <div class="mobile-menu-footer">
+      <hr class="mobile-divider" />
+      <div class="lang-switch mobile-lang" role="group" aria-label="Выбор языка">
+        <button type="button" class="lang-btn" data-lang="eng">ENG</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Главный баннер / фото -->
+    <section class="hero-media">
+      <div class="container">
+        <div class="media-placeholder hero-placeholder" data-slot="hero-banner">
+          <img src="img/hero.jpg" alt="Работа веб-дизайнера за компьютером в школе дизайна">
+        </div>
+      </div>
+    </section>
+
+    <!-- О НАС -->
+    <section class="section section--blue about-section" id="about">
+      <div class="container narrow-container">
+        <h2 class="section-title section-title--light">О НАС</h2>
+        <p class="about-lead">
+          ПРИВЕТ! Меня зовут Наталья Родотова и я руководитель школы WEB-дизайна в г. Таганрог.
+        </p>
+        <p class="about-text">
+          В нашей школе вы сможете научиться создавать дизайн-макеты сайтов, верстать сайты, размещать их на хостинге.
+        </p>
+      </div>
+    </section>
+
+    <!-- АКЦИИ -->
+    <section class="section section--white promos-section" id="promos">
+      <div class="container">
+        <h2 class="section-title section-title--blue">АКЦИИ</h2>
+
+        <div class="promos-grid">
+          <article class="promo-card">
+            <div class="promo-icon promo-icon--ps" data-slot="promo-ps">
+              <img src="img/PS.png" alt="Скидка 35% на курс Photoshop">
+            </div>
+            <p class="promo-discount">-35%</p>
+            <h3 class="promo-label">Графический<br />дизайн<br />PHOTOSHOP</h3>
+          </article>
+
+          <article class="promo-card">
+            <div class="promo-icon promo-icon--ai" data-slot="promo-ai">
+              <img src="img/AI.png" alt="Скидка 35% на курс Illustrator">
+            </div>
+            <p class="promo-discount">-35%</p>
+            <h3 class="promo-label">Графический<br />дизайн<br />ILLUSTRATOR</h3>
+          </article>
+
+          <article class="promo-card">
+            <div class="promo-icon promo-icon--html" data-slot="promo-html">
+              <img src="img/HTML.png" alt="Скидка 20% на вёрстку HTML">
+            </div>
+            <p class="promo-discount">-20%</p>
+            <h3 class="promo-label">Верстка<br />HTML</h3>
+          </article>
+
+          <article class="promo-card">
+            <div class="promo-icon promo-icon--css" data-slot="promo-css">
+              <img src="img/CSS.png" alt="Скидка 10% на основы CSS">
+            </div>
+            <p class="promo-discount">-10%</p>
+            <h3 class="promo-label">Основы CSS</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАТАЛОГ КУРСОВ -->
+    <section class="section section--blue courses-section" id="courses">
+      <div class="container">
+        <h2 class="section-title section-title--light">КАТАЛОГ КУРСОВ</h2>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div class="media-placeholder course-placeholder" data-slot="course-1">
+              <img src="img/photo.png" alt="Курс Photoshop">
+            </div>
+            <p class="course-caption">Графический дизайн: Photoshop</p>
+          </article>
+
+          <article class="course-card">
+            <div class="media-placeholder course-placeholder" data-slot="course-2">
+              <img src="img/webdesin.png" alt="Курс HTML CSS JS Bootstrap">
+            </div>
+            <p class="course-caption">HTML, CSS, JS и Bootstrap</p>
+          </article>
+
+          <article class="course-card">
+            <div class="media-placeholder course-placeholder" data-slot="course-3">
+              <img src="img/webdesin2.png" alt="Практический курс">
+            </div>
+            <p class="course-caption">Верстка HTML и основы CSS</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕПОДАВАТЕЛИ -->
+    <section class="section section--white teachers-section" id="teachers">
+      <div class="container">
+        <h2 class="section-title section-title--blue">ПРЕПОДАВАТЕЛИ</h2>
+
+        <div class="teachers-list">
+          <article class="teacher-item">
+            <div class="avatar-placeholder" data-slot="teacher-1">
+              <img src="img/image 4.png" alt="Богданов Платон">
+            </div>
+            <h3 class="teacher-name">Богданов Платон Егорович</h3>
+          </article>
+
+          <article class="teacher-item">
+            <div class="avatar-placeholder" data-slot="teacher-2">
+              <img src="img/image 5.png" alt="Герасимов Александр">
+            </div>
+            <h3 class="teacher-name">Герасимов Александр Даниилович</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЗАПИСАТЬСЯ НА КУРС -->
+    <section class="section section--blue enroll-section" id="enroll">
+      <div class="container">
+        <h2 class="section-title section-title--light">ЗАПИСАТЬСЯ НА КУРС</h2>
+
+        <form class="enroll-form" id="enrollForm" novalidate>
+          <div class="form-row">
+            <label for="phoneInput" class="form-label">НОМЕР ТЕЛЕФОНА</label>
+            <input
+              type="tel"
+              id="phoneInput"
+              name="phone"
+              class="form-control"
+              placeholder="+7 (999) 000-00-00"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="courseSelect" class="form-label">ВЫБРАТЬ КУРС</label>
+            <select id="courseSelect" name="course" class="form-control" required>
+              <option value="" selected disabled>Выберите курс</option>
+              <option value="photoshop">Графический дизайн: Photoshop</option>
+              <option value="illustrator">Графический дизайн: Illustrator</option>
+              <option value="html-css">Верстка HTML и основы CSS</option>
+              <option value="bootstrap-js">HTML, CSS, JS и Bootstrap</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-submit">Отправить заявку</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- КОНТАКТЫ / ПОДВАЛ -->
+  <footer class="section section--white footer-section" id="contacts">
+    <div class="container footer-inner">
+      <h2 class="section-title section-title--blue">КОНТАКТЫ</h2>
+
+      <p class="footer-lead">Хотите узнать больше?</p>
+      <p class="footer-write">ПИШИТЕ</p>
+
+      <a href="#enroll" class="btn-pill btn-pill--lg">Узнать поближе</a>
+
+      <div class="socials" aria-label="Социальные сети">
+        <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social-placeholder" data-slot="social-tg" aria-label="Telegram">
+          <span>TG</span>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-placeholder" data-slot="social-ig" aria-label="Instagram">
+          <span>IG</span>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-placeholder" data-slot="social-tw" aria-label="Twitter">
+          <span>TW</span>
+        </a>
+        <a href="https://vk.com" target="_blank" rel="noopener noreferrer" class="social-placeholder" data-slot="social-vk" aria-label="VK">
+          <span>VK</span>
+        </a>
+      </div>
+
+      <div class="footer-mobile-brand">
+        <span class="brand-hex brand-hex--sm" aria-hidden="true"></span>
+        <div class="footer-mobile-meta">
+          <strong>WEB-<br />ДИЗАЙН</strong>
+          <a href="tel:88008005088">8-800-800-5088</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <footer class="bottom-footer">
+    <div class="container bottom-footer-inner">
+      <a href="#top" class="brand bottom-footer-brand scroll-top-logo">
+        <span class="brand-hex brand-hex--light" aria-hidden="true"></span>
+        <span class="brand-text">WEB-<br />ДИЗАЙН</span>
+      </a>
+
+      <nav class="bottom-footer-nav" aria-label="Навигация в подвале">
+        <a href="#about">О нас</a>
+        <a href="#promos">Акции</a>
+        <a href="#courses">Курсы</a>
+        <a href="#teachers">Преподаватели</a>
+        <a href="#enroll">Записаться</a>
+      </nav>
+
+      <div class="bottom-footer-meta">
+        <a href="tel:88008005088">8-800-800-5088</a>
+        <span>&copy; 2026 Школа веб-дизайна, Таганрог</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
