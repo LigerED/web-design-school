@@ -1,4 +1,4 @@
 User-agent 
 Allow 
 
-Sitemap httpsexample.comsitemap.xml
+Sitemap: https://ligered.github.io/web-design-school/
